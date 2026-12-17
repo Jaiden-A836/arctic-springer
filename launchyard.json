@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Arctic Springer",
+    "slug": "arctic-springer",
+    "genre": "platformer",
+    "seed": 982751965,
+    "os_target": "macos",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_blocks",
+        "name": "Falling Blocks",
+        "desc": "Blocks that drop from the ceiling"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "double_jump",
+        "name": "Double Jump",
+        "desc": "Jump again in mid-air to reach high platforms"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "flag_dash",
+        "name": "Flag Dash",
+        "desc": "Reach the flag at the end of every level",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Run right, jump the pits and stomp enemies. Reach the flag to finish the level."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "cartoon",
+        "name": "Cartoon",
+        "desc": "Round, friendly shapes with bold outlines",
+        "extra": {
+          "font": "\"Trebuchet MS\", \"Comic Sans MS\", \"Chalkboard SE\", sans-serif",
+          "frame": "solid",
+          "radius": "24px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "violet_neon",
+        "name": "Violet Neon",
+        "desc": "Violet on midnight purple, eerie square-wave sound",
+        "extra": {
+          "accent": "#C084FC",
+          "bg": "#170B2E",
+          "danger": "#FACC15",
+          "root": "123.47",
+          "scale": "0, 2, 3, 7, 8",
+          "tempo": "128",
+          "text": "#F1E4FF",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 1,
+      "height": 15,
+      "hue_shift": 19,
+      "targets": 4,
+      "tick_ms": 94,
+      "tone_shift": 0,
+      "turn_limit": 607,
+      "width": 32
+    },
+    "description": "Arctic Springer is a platformer with Double Jump movement, Falling Blocks as hazards and Flag Dash rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "a9717fef5db7f459e37e7b4622023ed6e5603c10ee0b83486f585d281e68e54a",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
